@@ -1,0 +1,63 @@
+body{
+    background-color: rgb(185, 246, 242);
+}
+
+#header{
+    background-color: rgb(143, 242, 255);
+    text-align: center;
+    font-style: oblique;
+    font-size: xx-large;
+    border: 1px dashed;
+    box-shadow: -5px 5px 17px black;
+}
+
+.blog{
+    background-color: rgb(145, 174, 94);
+    color: rgb(38, 35, 32);
+    text-align: justify;
+    padding: 20px;
+    font-size: medium;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    border: 1px solid blue;
+    border-radius: 5px;
+    
+}
+
+#food{
+    margin: 20px;
+    color: rgb(24, 26, 25);
+    font-size: 25px;
+}
+
+.list{
+    margin:15px 30px;
+    background-color: rgb(157, 87, 87);
+    height: 100px;
+    width: 200px;
+    padding: 30px;
+    border-radius: 5px;
+    box-shadow: -5px 8px 15px black;
+ 
+
+}
+
+.place{
+    background-color: rgb(185, 125, 241);
+    width:200px;
+    height: auto;
+    margin: 50px;
+    border-radius: 6px;
+    box-shadow: -5px 8px 16px black;
+    font-size: 17px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    overflow-wrap: anywhere;
+    padding-bottom: 20px;
+}
+
+#box2{
+     margin: 10px 10px;
+     display: block;
+     padding-top: 20px;
+  
+   
+}
